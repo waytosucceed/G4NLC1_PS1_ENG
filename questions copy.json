@@ -1,0 +1,208 @@
+{
+  "heading": "Diphthongs “ai” and “ay”",
+  "topics": [
+    {
+      "heading": "Diphthongs “ai” and “ay”",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/no.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/bed.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/hi.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 4,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/top.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/he.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 6,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/dog.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 7,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/my.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/pen.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 9,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/map.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/fan.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "Hear the word. Does it have a closed syllable or an open syllable?",
+          "questionSound":"./assests/sounds/bit.mp3",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "What is the syllable type in the word \"sun\"?",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 13,
+          "question": "Which of these words has 2 syllables and ends with a closed syllable?",
+          "options": [
+            { "text": "rocket" },
+            { "text": "hero" },
+            { "text": "go" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 14,
+          "question": "Which word has a syllable that ends with a vowel?",
+          "options": [
+            { "text": "pilot" },
+            { "text": "ten" },
+            { "text": "stamp" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 15,
+          "question": "Which of these has 4 syllables?",
+          "options": [
+            { "text": "jacket" },
+            { "text": "magnet" },
+            { "text": "caterpillar" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 16,
+          "question": "Which word starts with an open syllable?",
+          "options": [
+            { "text": "tiger" },
+            { "text": "basket" },
+            { "text": "carpet" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 17,
+          "question": "What type of syllable is in the word \"men\"?",
+          "options": [
+            { "text": "Open" },
+            { "text": "Closed" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 18,
+          "question": "Which word has 2 syllables?",
+          "options": [
+            { "text": "elephant" },
+            { "text": "window" },
+            { "text": "alligator" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 19,
+          "question": "What kind of syllable is \"go\"?",
+          "options": [
+            { "text": "Closed" },
+            { "text": "Open" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 20,
+          "question": "Which word has only one syllable?",
+          "options": [
+            { "text": "tomato" },
+            { "text": "pen" },
+            { "text": "animal" }
+          ],
+          "answer": 1
+        }
+      ]
+      
+    }
+  ]
+}
